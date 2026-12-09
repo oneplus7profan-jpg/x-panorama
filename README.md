@@ -45,3 +45,8 @@ The repository includes automated regression/quality tests (`tests/`) and a rele
 
 ```bash
 node scripts/verify-release.mjs
+```
+
+## 日本語概要
+
+レタッチ済み画像を X（Twitter）向けの 4 枚パノラマ投稿用に分割・結合・プレビュー・自動検査・保存できる、完全ローカル動作の PWA です。画像は外部サーバーへ送信されず、Web Worker を用いてブラウザ内だけで処理が完結します。1枚画像の4分割（3:2 / VRChat 8K 16:9 / カスタム対応）と4枚画像の並び替え・結合プレビューの両方に対応しています。
